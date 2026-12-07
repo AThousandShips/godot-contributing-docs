@@ -4,3 +4,4 @@
 
 # Blocks requests from CI runners (403).
 ^https://stackoverflow\.com/
+^https://hosted\.weblate\.org/
